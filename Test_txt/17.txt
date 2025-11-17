@@ -1,0 +1,15 @@
+Test Case 17
+============
+
+Summary:
+  UE sends: Authentication Response
+  Network mode: Send
+  Network requeste/reply: Service Reject
+
+Procedure:
+  1) UL → Network: Authentication Response
+  2) Network action: Send
+  3) DL ← Network: Service Reject
+
+Downlink Parameters:
+  - T3448 value: 100

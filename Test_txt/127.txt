@@ -1,0 +1,16 @@
+Test Case 127
+=============
+
+Summary:
+  UE sends: Identity Response
+  Network mode: Send
+  Network requeste/reply: Deregistration Accept
+
+Procedure:
+  1) UL → Network: Identity Response
+  2) Network action: Send
+  3) DL ← Network: Deregistration Accept
+
+Downlink Parameters:
+  - Security header type: Plain NAS message (no protection)
+  - Deregistration accept security: Disabled

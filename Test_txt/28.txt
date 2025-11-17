@@ -1,0 +1,19 @@
+Test Case 28
+============
+
+Summary:
+  UE sends: Security Mode Complete
+  Network mode: Send
+  Network requeste/reply: Security Mode Command
+
+Procedure:
+  1) UL → Network: Security Mode Complete
+  2) Network action: Send
+  3) DL ← Network: Security Mode Command
+
+Downlink Parameters:
+  - Ngksi tsc: 2
+  - Ngksi ksi: 3
+  - Abba: 2222
+  - Nas security encryption: Security Algorithms 128 EEA2
+  - Nas security integrity: Security Algorithms EIA0

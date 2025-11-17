@@ -1,0 +1,19 @@
+Test Case 222
+=============
+
+Summary:
+  UE sends: Service Request
+  Network mode: Send
+  Network requeste/reply: Service Accept
+
+Procedure:
+  1) UL → Network: Service Request
+  2) Network action: Send
+  3) DL ← Network: Service Accept
+
+Downlink Parameters:
+  - Pdu session status psi: Value1
+  - Pdu session reactivation result psi: Value1
+  - T3448 value: NUM Value2
+  - Security header type: Plain NAS message (no protection)
+  - Service accept security: Disabled

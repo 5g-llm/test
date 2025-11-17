@@ -1,0 +1,22 @@
+Test Case 273
+=============
+
+Summary:
+  UE sends: Authentication Response
+  Network mode: Send
+  Network requeste/reply: Deregistration Request
+
+Procedure:
+  1) UL → Network: Authentication Response
+  2) Network action: Send
+  3) DL ← Network: Deregistration Request
+
+Downlink Parameters:
+  - Gmm cause: Cause Slice NOT Allowed IN PLMN
+  - Security header type: Security Header Integrity Protected and ciphered with new Security Context
+  - T3346 value: 100
+  - De registration type – Switch off: 0
+  - De registration type – Tsc: 0
+  - De registration type – Ksi: 4
+  - De registration type – Re registration required: Deregistration Reason MT Email
+  - De registration type – Access type: Access TYPE NON 3GPP

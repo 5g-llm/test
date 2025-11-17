@@ -1,0 +1,23 @@
+Test Case 258
+=============
+
+Summary:
+  UE sends: Registration Complete
+  Network mode: Send
+  Network requeste/reply: Deregistration Request
+
+Procedure:
+  1) UL → Network: Registration Complete
+  2) Network action: Send
+  3) DL ← Network: Deregistration Request
+
+Downlink Parameters:
+  - Gmm cause: Cause NO Suitable Cells IN TA
+  - T3346 value: 100
+  - De registration type – Switch off: 0
+  - De registration type – Tsc: 0
+  - De registration type – Ksi: 7
+  - De registration type – Re registration required: Deregistration Reason MT HIGH RATE Packet DATA
+  - De registration type – Access type: Access TYPE BOTH 3gpp and non 3GPP
+  - Security header type: Plain NAS message (no protection)
+  - Deregistration request security: Disabled

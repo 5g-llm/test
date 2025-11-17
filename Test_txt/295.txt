@@ -1,0 +1,16 @@
+Test Case 295
+=============
+
+Summary:
+  UE sends: Security Mode Complete
+  Network mode: Send
+  Network requeste/reply: Service Reject
+
+Procedure:
+  1) UL → Network: Security Mode Complete
+  2) Network action: Send
+  3) DL ← Network: Service Reject
+
+Downlink Parameters:
+  - Gmm cause: Cause Missing OR Unknown Slice TYPE
+  - Security header type: Security Header Integrity Protected and new Security Context

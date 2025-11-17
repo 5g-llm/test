@@ -1,0 +1,16 @@
+Test Case 239
+=============
+
+Summary:
+  UE sends: Identity Response
+  Network mode: Send
+  Network requeste/reply: Identity Request
+
+Procedure:
+  1) UL → Network: Identity Response
+  2) Network action: Send
+  3) DL ← Network: Identity Request
+
+Downlink Parameters:
+  - Identity type: Request UE’s IMEISV
+  - Security header type: Integrity protected

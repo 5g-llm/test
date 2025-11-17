@@ -1,0 +1,20 @@
+Test Case 274
+=============
+
+Summary:
+  UE sends: Authentication Response
+  Network mode: Send
+  Network requeste/reply: Deregistration Request
+
+Procedure:
+  1) UL → Network: Authentication Response
+  2) Network action: Send
+  3) DL ← Network: Deregistration Request
+
+Downlink Parameters:
+  - Security header type: Integrity protected
+  - T3346 value: 100
+  - De registration type – Switch off: 0
+  - De registration type – Ksi: 0
+  - De registration type – Re registration required: Deregistration Reason MT MMS
+  - De registration type – Access type: Access TYPE NON 3GPP

@@ -1,0 +1,23 @@
+Test Case 231
+=============
+
+Summary:
+  UE sends: Ul Nas Transport
+  Network mode: Send
+  Network requeste/reply: Security Mode Command
+
+Procedure:
+  1) UL → Network: Ul Nas Transport
+  2) Network action: Send
+  3) DL ← Network: Security Mode Command
+
+Downlink Parameters:
+  - Ngksi tsc: 0
+  - Ngksi ksi: 0
+  - Abba: 1
+  - Nas security encryption: Security Algorithms NEA6
+  - Nas security integrity: Security Algorithms NIA5
+  - Selected eps nas security algorithms: Security Algorithms 128 NIA3
+  - Imeisv request: Imeisv NOT Requested
+  - Security header type: Plain NAS message (no protection)
+  - Security mode command security: Disabled

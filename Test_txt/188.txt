@@ -1,0 +1,16 @@
+Test Case 188
+=============
+
+Summary:
+  UE sends: Service Request
+  Network mode: Send
+  Network requeste/reply: Deregistration Accept
+
+Procedure:
+  1) UL → Network: Service Request
+  2) Network action: Send
+  3) DL ← Network: Deregistration Accept
+
+Downlink Parameters:
+  - Security header type: Plain NAS message (no protection)
+  - Deregistration accept security: Disabled

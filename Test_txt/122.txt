@@ -1,0 +1,15 @@
+Test Case 122
+=============
+
+Summary:
+  UE sends: Registration Request
+  Network mode: Send
+  Network requeste/reply: Service Reject
+
+Procedure:
+  1) UL → Network: Registration Request
+  2) Network action: Send
+  3) DL ← Network: Service Reject
+
+Downlink Parameters:
+  - Gmm cause: Cause UE Identity Cannot BE Derived BY THE Network

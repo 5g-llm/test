@@ -1,0 +1,18 @@
+Test Case 70
+============
+
+Summary:
+  UE sends: Registration Complete
+  Network mode: Send
+  Network requeste/reply: Security Mode Command
+
+Procedure:
+  1) UL → Network: Registration Complete
+  2) Network action: Send
+  3) DL ← Network: Security Mode Command
+
+Downlink Parameters:
+  - Security header type: Security Header Integrity Protected and ciphterd with new Integrity Context
+  - Ngksi tsc: 1
+  - Ngksi ksi: 3
+  - Abba: 0000

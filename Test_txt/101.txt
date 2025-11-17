@@ -1,0 +1,22 @@
+Test Case 101
+=============
+
+Summary:
+  UE sends: Ul Nas Transport
+  Network mode: Send
+  Network requeste/reply: Security Mode Command
+
+Procedure:
+  1) UL → Network: Ul Nas Transport
+  2) Network action: Send
+  3) DL ← Network: Security Mode Command
+
+Downlink Parameters:
+  - Security header type: Security Header Integrity Protected and new Security Context
+  - Ngksi tsc: 2
+  - Ngksi ksi: 0
+  - Abba: 0000
+  - Nas security encryption: Security Algorithms 128 EEA3
+  - Nas security integrity: Security Algorithms 128 NIA2
+  - Selected eps nas security algorithms: Security Algorithms 128 NEA3
+  - Imeisv request: Imeisv NOT Requested

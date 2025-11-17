@@ -1,0 +1,16 @@
+Test Case 110
+=============
+
+Summary:
+  UE sends: Registration Complete
+  Network mode: Send
+  Network requeste/reply: Gmm Status
+
+Procedure:
+  1) UL → Network: Registration Complete
+  2) Network action: Send
+  3) DL ← Network: Gmm Status
+
+Downlink Parameters:
+  - Security header type: Security Header Integrity Protected and ciphterd with new Integrity Context
+  - Gmm cause: Cause Message NOT Compatible with the Protocol State

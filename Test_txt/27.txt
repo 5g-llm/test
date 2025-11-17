@@ -1,0 +1,22 @@
+Test Case 27
+============
+
+Summary:
+  UE sends: Security Mode Complete
+  Network mode: Send
+  Network requeste/reply: Deregistration Request
+
+Procedure:
+  1) UL → Network: Security Mode Complete
+  2) Network action: Send
+  3) DL ← Network: Deregistration Request
+
+Downlink Parameters:
+  - Gmm cause: Cause Roaming NOT Allowed IN TA
+  - Security header type: Security Header Integrity Protected and ciphered with new Security Context
+  - T3346 value: 100
+  - De registration type – Switch off: 1
+  - De registration type – Tsc: 0
+  - De registration type – Ksi: 7
+  - De registration type – Re registration required: Deregistration Reason MT Streaming
+  - De registration type – Access type: Access TYPE BOTH 3gpp and non 3GPP

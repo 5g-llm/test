@@ -1,0 +1,18 @@
+Test Case 160
+=============
+
+Summary:
+  UE sends: Identity Response
+  Network mode: Send
+  Network requeste/reply: Configuration Update Command
+
+Procedure:
+  1) UL → Network: Identity Response
+  2) Network action: Send
+  3) DL ← Network: Configuration Update Command
+
+Downlink Parameters:
+  - Network daylight saving time: NO Adjustment FOR Daylight Saving TIME
+  - Sms indication type: Service TYPE Mobile Terminated Services
+  - Security header type: Plain NAS message (no protection)
+  - Configuration update command security: Disabled

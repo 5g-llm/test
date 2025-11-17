@@ -1,0 +1,16 @@
+Test Case 297
+=============
+
+Summary:
+  UE sends: Security Mode Complete
+  Network mode: Send
+  Network requeste/reply: Deregistration Accept
+
+Procedure:
+  1) UL → Network: Security Mode Complete
+  2) Network action: Send
+  3) DL ← Network: Deregistration Accept
+
+Downlink Parameters:
+  - Security header type: Plain NAS message (no protection)
+  - Deregistration accept security: Disabled

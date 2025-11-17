@@ -1,0 +1,18 @@
+Test Case 173
+=============
+
+Summary:
+  UE sends: Security Mode Complete
+  Network mode: Send
+  Network requeste/reply: Service Reject
+
+Procedure:
+  1) UL → Network: Security Mode Complete
+  2) Network action: Send
+  3) DL ← Network: Service Reject
+
+Downlink Parameters:
+  - Gmm cause: Cause Maximum DATA RATE PER UE FOR USER Plane Integrity Protection IS TOO LOW
+  - Security header type: Integrity protected and ciphered
+  - T3346 value: 100
+  - T3448 value: 100

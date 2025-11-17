@@ -1,0 +1,17 @@
+Test Case 263
+=============
+
+Summary:
+  UE sends: Ul Nas Transport
+  Network mode: Send
+  Network requeste/reply: Registration Reject
+
+Procedure:
+  1) UL → Network: Ul Nas Transport
+  2) Network action: Send
+  3) DL ← Network: Registration Reject
+
+Downlink Parameters:
+  - Security header type: Integrity protected and ciphered
+  - Gmm cause: Cause Temporarily NOT Authorized FOR THIS SNPN
+  - T3502 value: 100

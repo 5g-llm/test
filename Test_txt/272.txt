@@ -1,0 +1,16 @@
+Test Case 272
+=============
+
+Summary:
+  UE sends: Registration Request
+  Network mode: Send
+  Network requeste/reply: Service Accept
+
+Procedure:
+  1) UL → Network: Registration Request
+  2) Network action: Send
+  3) DL ← Network: Service Accept
+
+Downlink Parameters:
+  - Security header type: Security Header FOR Service Request Message
+  - T3448 value: 50

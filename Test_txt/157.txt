@@ -1,0 +1,16 @@
+Test Case 157
+=============
+
+Summary:
+  UE sends: Registration Request
+  Network mode: Send
+  Network requeste/reply: Deregistration Request
+
+Procedure:
+  1) UL → Network: Registration Request
+  2) Network action: Send
+  3) DL ← Network: Deregistration Request
+
+Downlink Parameters:
+  - Gmm cause: Cause Roaming NOT Allowed IN TA
+  - T3346 value: 100

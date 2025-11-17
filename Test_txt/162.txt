@@ -1,0 +1,19 @@
+Test Case 162
+=============
+
+Summary:
+  UE sends: Identity Response
+  Network mode: Send
+  Network requeste/reply: Service Accept
+
+Procedure:
+  1) UL → Network: Identity Response
+  2) Network action: Send
+  3) DL ← Network: Service Accept
+
+Downlink Parameters:
+  - Security header type: Integrity protected and partially ciphered
+  - Pdu session status psi: 2
+  - Pdu session reactivation result psi: 2
+  - Pdu session reactivation result error cause: 2
+  - T3448 value: 200

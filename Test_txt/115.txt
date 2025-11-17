@@ -1,0 +1,19 @@
+Test Case 115
+=============
+
+Summary:
+  UE sends: Service Request
+  Network mode: Send
+  Network requeste/reply: Security Mode Command
+
+Procedure:
+  1) UL → Network: Service Request
+  2) Network action: Send
+  3) DL ← Network: Security Mode Command
+
+Downlink Parameters:
+  - Nas security encryption: Security Algorithms NEA4
+  - Nas security integrity: Security Algorithms 128 NIA3
+  - Selected eps nas security algorithms: Security Algorithms 128 EIA2
+  - Ngksi ksi: 7
+  - Abba: 0000

@@ -1,0 +1,16 @@
+Test Case 177
+=============
+
+Summary:
+  UE sends: Registration Complete
+  Network mode: Send
+  Network requeste/reply: Authentication Request
+
+Procedure:
+  1) UL → Network: Registration Complete
+  2) Network action: Send
+  3) DL ← Network: Authentication Request
+
+Downlink Parameters:
+  - Ngksi tsc: 0
+  - Abba: 0101

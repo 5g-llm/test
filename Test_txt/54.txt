@@ -1,0 +1,16 @@
+Test Case 54
+============
+
+Summary:
+  UE sends: Service Request
+  Network mode: Send
+  Network requeste/reply: Gmm Status
+
+Procedure:
+  1) UL → Network: Service Request
+  2) Network action: Send
+  3) DL ← Network: Gmm Status
+
+Downlink Parameters:
+  - Gmm cause: Cause Conditional IE Error
+  - Security header type: Security Header FOR Service Request Message

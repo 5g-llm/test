@@ -1,0 +1,15 @@
+Test Case 124
+=============
+
+Summary:
+  UE sends: Identity Response
+  Network mode: Send
+  Network requeste/reply: Identity Request
+
+Procedure:
+  1) UL → Network: Identity Response
+  2) Network action: Send
+  3) DL ← Network: Identity Request
+
+Downlink Parameters:
+  - Identity type: 5GS Mobile Identity IS NOT Available

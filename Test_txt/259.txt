@@ -1,0 +1,17 @@
+Test Case 259
+=============
+
+Summary:
+  UE sends: Ul Nas Transport
+  Network mode: Send
+  Network requeste/reply: Gmm Status
+
+Procedure:
+  1) UL → Network: Ul Nas Transport
+  2) Network action: Send
+  3) DL ← Network: Gmm Status
+
+Downlink Parameters:
+  - Gmm cause: Cause Information Element NON Existent OR NOT Implemented
+  - Security header type: Plain NAS message (no protection)
+  - Gmm status security: Disabled

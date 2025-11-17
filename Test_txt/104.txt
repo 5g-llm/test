@@ -1,0 +1,22 @@
+Test Case 104
+=============
+
+Summary:
+  UE sends: Ul Nas Transport
+  Network mode: Send
+  Network requeste/reply: Deregistration Request
+
+Procedure:
+  1) UL → Network: Ul Nas Transport
+  2) Network action: Send
+  3) DL ← Network: Deregistration Request
+
+Downlink Parameters:
+  - Gmm cause: Cause LADN NOT Available
+  - Security header type: Integrity protected with new security context
+  - T3346 value: 100
+  - De registration type – Switch off: 1
+  - De registration type – Tsc: 1
+  - De registration type – Ksi: 7
+  - De registration type – Re registration required: Deregistration Reason MO SMS
+  - De registration type – Access type: Access TYPE BOTH 3gpp and non 3GPP

@@ -1,0 +1,17 @@
+Test Case 38
+============
+
+Summary:
+  UE sends: Registration Complete
+  Network mode: Send
+  Network requeste/reply: Security Mode Command
+
+Procedure:
+  1) UL → Network: Registration Complete
+  2) Network action: Send
+  3) DL ← Network: Security Mode Command
+
+Downlink Parameters:
+  - Abba: 0
+  - Nas security encryption: Security Algorithms NEA0
+  - Selected eps nas security algorithms: Security Algorithms EIA0

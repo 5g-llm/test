@@ -1,0 +1,17 @@
+Test Case 183
+=============
+
+Summary:
+  UE sends: Ul Nas Transport
+  Network mode: Send
+  Network requeste/reply: Authentication Request
+
+Procedure:
+  1) UL → Network: Ul Nas Transport
+  2) Network action: Send
+  3) DL ← Network: Authentication Request
+
+Downlink Parameters:
+  - Security header type: Integrity protected and ciphered
+  - Authentication parameter rand: 5555555555555555555
+  - Authentication parameter autn: 0000000

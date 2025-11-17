@@ -1,0 +1,22 @@
+Test Case 292
+=============
+
+Summary:
+  UE sends: Authentication Response
+  Network mode: Send
+  Network requeste/reply: Deregistration Request
+
+Procedure:
+  1) UL → Network: Authentication Response
+  2) Network action: Send
+  3) DL ← Network: Deregistration Request
+
+Downlink Parameters:
+  - Gmm cause: Cause PEI NOT Accepted
+  - Security header type: Integrity protected
+  - T3346 value: 100
+  - De registration type – Switch off: 1
+  - De registration type – Tsc: 0
+  - De registration type – Ksi: 4
+  - De registration type – Re registration required: Deregistration Reason MO HIGH RATE Packet DATA
+  - De registration type – Access type: Access TYPE BOTH 3gpp and non 3GPP

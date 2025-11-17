@@ -1,0 +1,16 @@
+Test Case 196
+=============
+
+Summary:
+  UE sends: Service Request
+  Network mode: Send
+  Network requeste/reply: Configuration Update Command
+
+Procedure:
+  1) UL → Network: Service Request
+  2) Network action: Send
+  3) DL ← Network: Configuration Update Command
+
+Downlink Parameters:
+  - Network daylight saving time: PLUS 1 HOUR Adjustment FOR Daylight Saving TIME
+  - Security header type: Integrity protected and partially ciphered

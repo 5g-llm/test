@@ -1,0 +1,16 @@
+Test Case 139
+=============
+
+Summary:
+  UE sends: Registration Request
+  Network mode: Send
+  Network requeste/reply: Authentication Request
+
+Procedure:
+  1) UL → Network: Registration Request
+  2) Network action: Send
+  3) DL ← Network: Authentication Request
+
+Downlink Parameters:
+  - Authentication parameter rand: 1000
+  - Security header type: Integrity protected and partially ciphered

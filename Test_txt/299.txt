@@ -1,0 +1,15 @@
+Test Case 299
+=============
+
+Summary:
+  UE sends: Security Mode Complete
+  Network mode: Send
+  Network requeste/reply: Authentication Reject
+
+Procedure:
+  1) UL → Network: Security Mode Complete
+  2) Network action: Send
+  3) DL ← Network: Authentication Reject
+
+Downlink Parameters:
+  - Security header type: Integrity protected and ciphered

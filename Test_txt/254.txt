@@ -1,0 +1,21 @@
+Test Case 254
+=============
+
+Summary:
+  UE sends: Ul Nas Transport
+  Network mode: Send
+  Network requeste/reply: Service Accept
+
+Procedure:
+  1) UL → Network: Ul Nas Transport
+  2) Network action: Send
+  3) DL ← Network: Service Accept
+
+Downlink Parameters:
+  - Pdu session status psi: 1
+  - Pdu session reactivation result psi: 1
+  - Pdu session reactivation result error cause: 2
+  - T3448 value: 100
+  - Eap message: EAP String2
+  - Security header type: Plain NAS message (no protection)
+  - Service accept security: Disabled

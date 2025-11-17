@@ -1,0 +1,15 @@
+Test Case 39
+============
+
+Summary:
+  UE sends: Registration Complete
+  Network mode: Send
+  Network requeste/reply: Configuration Update Command
+
+Procedure:
+  1) UL → Network: Registration Complete
+  2) Network action: Send
+  3) DL ← Network: Configuration Update Command
+
+Downlink Parameters:
+  - Sms indication type: Service TYPE Signalling

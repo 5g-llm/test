@@ -1,0 +1,19 @@
+Test Case 34
+============
+
+Summary:
+  UE sends: Security Mode Complete
+  Network mode: Send
+  Network requeste/reply: Deregistration Request
+
+Procedure:
+  1) UL → Network: Security Mode Complete
+  2) Network action: Send
+  3) DL ← Network: Deregistration Request
+
+Downlink Parameters:
+  - Security header type: Security Header Integrity Protected and ciphered with new Security Context
+  - De registration type – Switch off: 0
+  - De registration type – Tsc: 1
+  - De registration type – Re registration required: Deregistration Reason MO DATA
+  - De registration type – Access type: Access TYPE BOTH 3gpp and non 3GPP

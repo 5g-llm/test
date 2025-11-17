@@ -1,0 +1,18 @@
+Test Case 66
+============
+
+Summary:
+  UE sends: Ul Nas Transport
+  Network mode: Send
+  Network requeste/reply: Security Mode Command
+
+Procedure:
+  1) UL → Network: Ul Nas Transport
+  2) Network action: Send
+  3) DL ← Network: Security Mode Command
+
+Downlink Parameters:
+  - Ngksi tsc: 2
+  - Abba: 3
+  - Nas security encryption: Security Algorithms 128 EEA1
+  - Selected eps nas security algorithms: Security Algorithms NIA0

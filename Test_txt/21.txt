@@ -1,0 +1,15 @@
+Test Case 21
+============
+
+Summary:
+  UE sends: Authentication Response
+  Network mode: Send
+  Network requeste/reply: Authentication Request
+
+Procedure:
+  1) UL → Network: Authentication Response
+  2) Network action: Send
+  3) DL ← Network: Authentication Request
+
+Downlink Parameters:
+  - Authentication parameter rand: 0000000

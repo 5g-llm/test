@@ -1,0 +1,21 @@
+Test Case 86
+============
+
+Summary:
+  UE sends: Security Mode Complete
+  Network mode: Send
+  Network requeste/reply: Security Mode Command
+
+Procedure:
+  1) UL → Network: Security Mode Complete
+  2) Network action: Send
+  3) DL ← Network: Security Mode Command
+
+Downlink Parameters:
+  - Security header type: Integrity protected and ciphered
+  - Ngksi tsc: 3
+  - Ngksi ksi: 0
+  - Abba: 1111
+  - Nas security encryption: Security Algorithms 128 EEA1
+  - Nas security integrity: Security Algorithms 128 EIA2
+  - Selected eps nas security algorithms: Security Algorithms 128 EEA2

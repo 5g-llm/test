@@ -1,0 +1,19 @@
+Test Case 35
+============
+
+Summary:
+  UE sends: Security Mode Complete
+  Network mode: Send
+  Network requeste/reply: Service Accept
+
+Procedure:
+  1) UL → Network: Security Mode Complete
+  2) Network action: Send
+  3) DL ← Network: Service Accept
+
+Downlink Parameters:
+  - Security header type: Integrity protected
+  - Pdu session status psi: 1
+  - Pdu session reactivation result psi: 2
+  - Pdu session reactivation result error cause: 1
+  - T3448 value: 200

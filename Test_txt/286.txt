@@ -1,0 +1,16 @@
+Test Case 286
+=============
+
+Summary:
+  UE sends: Registration Request
+  Network mode: Send
+  Network requeste/reply: Gmm Status
+
+Procedure:
+  1) UL → Network: Registration Request
+  2) Network action: Send
+  3) DL ← Network: Gmm Status
+
+Downlink Parameters:
+  - Security header type: Integrity protected
+  - Gmm cause: Cause Message TYPE NOT Compatible with the Protocol State

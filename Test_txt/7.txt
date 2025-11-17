@@ -1,0 +1,18 @@
+Test Case 7
+===========
+
+Summary:
+  UE sends: Registration Request
+  Network mode: Send
+  Network requeste/reply: Authentication Request
+
+Procedure:
+  1) UL → Network: Registration Request
+  2) Network action: Send
+  3) DL ← Network: Authentication Request
+
+Downlink Parameters:
+  - Ngksi tsc: 0
+  - Ngksi ksi: 0
+  - Authentication parameter autn: 2000
+  - Security header type: Integrity protected and ciphered

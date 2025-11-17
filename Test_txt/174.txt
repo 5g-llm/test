@@ -1,0 +1,16 @@
+Test Case 174
+=============
+
+Summary:
+  UE sends: Security Mode Complete
+  Network mode: Send
+  Network requeste/reply: Authentication Request
+
+Procedure:
+  1) UL → Network: Security Mode Complete
+  2) Network action: Send
+  3) DL ← Network: Authentication Request
+
+Downlink Parameters:
+  - Ngksi tsc: 0
+  - Authentication parameter autn: 0000000

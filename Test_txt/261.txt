@@ -1,0 +1,19 @@
+Test Case 261
+=============
+
+Summary:
+  UE sends: Service Request
+  Network mode: Send
+  Network requeste/reply: Security Mode Command
+
+Procedure:
+  1) UL → Network: Service Request
+  2) Network action: Send
+  3) DL ← Network: Security Mode Command
+
+Downlink Parameters:
+  - Nas security encryption: Security Algorithms 128 EEA1
+  - Security header type: Security Header FOR Service Request Message
+  - Selected eps nas security algorithms: Security Algorithms NEA4
+  - Ngksi ksi: 6
+  - Abba: 0101

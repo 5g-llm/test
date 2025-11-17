@@ -1,0 +1,16 @@
+Test Case 92
+============
+
+Summary:
+  UE sends: Service Request
+  Network mode: Send
+  Network requeste/reply: Deregistration Request
+
+Procedure:
+  1) UL → Network: Service Request
+  2) Network action: Send
+  3) DL ← Network: Deregistration Request
+
+Downlink Parameters:
+  - De registration type – Switch off: 0
+  - De registration type – Ksi: 3

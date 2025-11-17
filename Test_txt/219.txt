@@ -1,0 +1,15 @@
+Test Case 219
+=============
+
+Summary:
+  UE sends: Ul Nas Transport
+  Network mode: Send
+  Network requeste/reply: Identity Request
+
+Procedure:
+  1) UL → Network: Ul Nas Transport
+  2) Network action: Send
+  3) DL ← Network: Identity Request
+
+Downlink Parameters:
+  - Identity type: Request S-TMSI

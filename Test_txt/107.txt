@@ -1,0 +1,22 @@
+Test Case 107
+=============
+
+Summary:
+  UE sends: Registration Complete
+  Network mode: Send
+  Network requeste/reply: Deregistration Request
+
+Procedure:
+  1) UL → Network: Registration Complete
+  2) Network action: Send
+  3) DL ← Network: Deregistration Request
+
+Downlink Parameters:
+  - Gmm cause: Cause Restricted Service AREA
+  - Security header type: Integrity protected and ciphered
+  - T3346 value: 100
+  - De registration type – Switch off: 0
+  - De registration type – Tsc: 0
+  - De registration type – Ksi: 6
+  - De registration type – Re registration required: Deregistration Reason MT Interactive Gaming
+  - De registration type – Access type: Access TYPE NON 3GPP

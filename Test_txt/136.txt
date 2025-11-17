@@ -1,0 +1,21 @@
+Test Case 136
+=============
+
+Summary:
+  UE sends: Identity Response
+  Network mode: Send
+  Network requeste/reply: Security Mode Command
+
+Procedure:
+  1) UL → Network: Identity Response
+  2) Network action: Send
+  3) DL ← Network: Security Mode Command
+
+Downlink Parameters:
+  - Nas security encryption: Security Algorithms EEA0
+  - Nas security integrity: Security Algorithms 128 NIA3
+  - Security header type: Security Header Integrity Protected and new Security Context
+  - Imeisv request: Imeisv NOT Requested
+  - Ngksi tsc: 1
+  - Ngksi ksi: 2
+  - Abba: 0

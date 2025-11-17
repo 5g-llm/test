@@ -1,0 +1,15 @@
+Test Case 109
+=============
+
+Summary:
+  UE sends: Ul Nas Transport
+  Network mode: Send
+  Network requeste/reply: Gmm Status
+
+Procedure:
+  1) UL → Network: Ul Nas Transport
+  2) Network action: Send
+  3) DL ← Network: Gmm Status
+
+Downlink Parameters:
+  - Security header type: Security Header Integrity Protected and new Security Context

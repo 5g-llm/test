@@ -1,0 +1,15 @@
+Test Case 77
+============
+
+Summary:
+  UE sends: Registration Request
+  Network mode: Send
+  Network requeste/reply: Identity Request
+
+Procedure:
+  1) UL → Network: Registration Request
+  2) Network action: Send
+  3) DL ← Network: Identity Request
+
+Downlink Parameters:
+  - Security header type: Security Header Integrity Protected and new Security Context

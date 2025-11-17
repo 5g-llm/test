@@ -1,0 +1,22 @@
+Test Case 236
+=============
+
+Summary:
+  UE sends: Authentication Response
+  Network mode: Send
+  Network requeste/reply: Security Mode Command
+
+Procedure:
+  1) UL → Network: Authentication Response
+  2) Network action: Send
+  3) DL ← Network: Security Mode Command
+
+Downlink Parameters:
+  - Ngksi tsc: 1
+  - Ngksi ksi: 0
+  - Abba: 1
+  - Nas security encryption: Security Algorithms NEA4
+  - Nas security integrity: Security Algorithms 128 EIA2
+  - Selected eps nas security algorithms: Security Algorithms NEA7
+  - Security header type: Plain NAS message (no protection)
+  - Security mode command security: Disabled

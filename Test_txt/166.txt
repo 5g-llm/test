@@ -1,0 +1,17 @@
+Test Case 166
+=============
+
+Summary:
+  UE sends: Authentication Response
+  Network mode: Send
+  Network requeste/reply: Configuration Update Command
+
+Procedure:
+  1) UL → Network: Authentication Response
+  2) Network action: Send
+  3) DL ← Network: Configuration Update Command
+
+Downlink Parameters:
+  - Security header type: Integrity protected
+  - Network daylight saving time: PLUS 2 Hours Adjustment FOR Daylight Saving TIME
+  - Sms indication type: Service TYPE Elevated Signalling

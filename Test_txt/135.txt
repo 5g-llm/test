@@ -1,0 +1,17 @@
+Test Case 135
+=============
+
+Summary:
+  UE sends: Registration Request
+  Network mode: Send
+  Network requeste/reply: Security Mode Command
+
+Procedure:
+  1) UL → Network: Registration Request
+  2) Network action: Send
+  3) DL ← Network: Security Mode Command
+
+Downlink Parameters:
+  - Nas security integrity: NIA0 (no integrity)
+  - Ngksi tsc: 1
+  - Ngksi ksi: 0

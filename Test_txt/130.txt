@@ -1,0 +1,19 @@
+Test Case 130
+=============
+
+Summary:
+  UE sends: Identity Response
+  Network mode: Send
+  Network requeste/reply: Authentication Request
+
+Procedure:
+  1) UL → Network: Identity Response
+  2) Network action: Send
+  3) DL ← Network: Authentication Request
+
+Downlink Parameters:
+  - Ngksi tsc: 0
+  - Ngksi ksi: 3
+  - Abba: 1111
+  - Authentication parameter rand: 5555555555555555555
+  - Authentication parameter autn: 5555555555555555555

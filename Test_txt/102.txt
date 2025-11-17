@@ -1,0 +1,19 @@
+Test Case 102
+=============
+
+Summary:
+  UE sends: Service Request
+  Network mode: Send
+  Network requeste/reply: Security Mode Command
+
+Procedure:
+  1) UL → Network: Service Request
+  2) Network action: Send
+  3) DL ← Network: Security Mode Command
+
+Downlink Parameters:
+  - Nas security integrity: NIA0 (no integrity)
+  - Selected eps nas security algorithms: Security Algorithms NEA5
+  - Imeisv request: Imeisv NOT Requested
+  - Ngksi tsc: 8
+  - Ngksi ksi: 7

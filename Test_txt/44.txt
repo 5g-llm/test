@@ -1,0 +1,17 @@
+Test Case 44
+============
+
+Summary:
+  UE sends: Ul Nas Transport
+  Network mode: Send
+  Network requeste/reply: Deregistration Request
+
+Procedure:
+  1) UL → Network: Ul Nas Transport
+  2) Network action: Send
+  3) DL ← Network: Deregistration Request
+
+Downlink Parameters:
+  - De registration type – Switch off: 0
+  - De registration type – Re registration required: Deregistration Reason MT NON REAL TIME Gaming
+  - De registration type – Access type: Access TYPE BOTH 3gpp and non 3GPP

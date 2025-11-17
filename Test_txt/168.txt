@@ -1,0 +1,16 @@
+Test Case 168
+=============
+
+Summary:
+  UE sends: Authentication Response
+  Network mode: Send
+  Network requeste/reply: Service Accept
+
+Procedure:
+  1) UL → Network: Authentication Response
+  2) Network action: Send
+  3) DL ← Network: Service Accept
+
+Downlink Parameters:
+  - Security header type: Integrity protected and partially ciphered
+  - Pdu session reactivation result error cause: 2

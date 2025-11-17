@@ -1,0 +1,18 @@
+Test Case 140
+=============
+
+Summary:
+  UE sends: Registration Request
+  Network mode: Send
+  Network requeste/reply: Authentication Request
+
+Procedure:
+  1) UL → Network: Registration Request
+  2) Network action: Send
+  3) DL ← Network: Authentication Request
+
+Downlink Parameters:
+  - Ngksi ksi: 1
+  - Authentication parameter rand: 0
+  - Authentication parameter autn: 0
+  - Security header type: Plain NAS message (no protection)

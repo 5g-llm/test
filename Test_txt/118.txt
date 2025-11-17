@@ -1,0 +1,16 @@
+Test Case 118
+=============
+
+Summary:
+  UE sends: Ul Nas Transport
+  Network mode: Send
+  Network requeste/reply: Configuration Update Command
+
+Procedure:
+  1) UL → Network: Ul Nas Transport
+  2) Network action: Send
+  3) DL ← Network: Configuration Update Command
+
+Downlink Parameters:
+  - Network daylight saving time: PLUS 1 HOUR Adjustment FOR Daylight Saving TIME
+  - Sms indication type: Service TYPE HIGH Priority Access

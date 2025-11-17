@@ -1,0 +1,18 @@
+Test Case 285
+=============
+
+Summary:
+  UE sends: Identity Response
+  Network mode: Send
+  Network requeste/reply: Deregistration Request
+
+Procedure:
+  1) UL → Network: Identity Response
+  2) Network action: Send
+  3) DL ← Network: Deregistration Request
+
+Downlink Parameters:
+  - Gmm cause: Cause PLMN NOT Allowed
+  - De registration type – Tsc: 1
+  - De registration type – Ksi: 0
+  - De registration type – Access type: Access TYPE NON 3GPP

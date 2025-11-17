@@ -1,0 +1,15 @@
+Test Case 57
+============
+
+Summary:
+  UE sends: Registration Request
+  Network mode: Send
+  Network requeste/reply: Authentication Reject
+
+Procedure:
+  1) UL → Network: Registration Request
+  2) Network action: Send
+  3) DL ← Network: Authentication Reject
+
+Downlink Parameters:
+  - None

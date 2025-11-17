@@ -1,0 +1,15 @@
+Test Case 141
+=============
+
+Summary:
+  UE sends: Authentication Response
+  Network mode: Send
+  Network requeste/reply: Authentication Reject
+
+Procedure:
+  1) UL → Network: Authentication Response
+  2) Network action: Send
+  3) DL ← Network: Authentication Reject
+
+Downlink Parameters:
+  - Security header type: Security Header FOR Service Request Message

@@ -1,0 +1,16 @@
+Test Case 40
+============
+
+Summary:
+  UE sends: Registration Complete
+  Network mode: Send
+  Network requeste/reply: Configuration Update Command
+
+Procedure:
+  1) UL → Network: Registration Complete
+  2) Network action: Send
+  3) DL ← Network: Configuration Update Command
+
+Downlink Parameters:
+  - Network daylight saving time: PLUS 2 Hours Adjustment FOR Daylight Saving TIME
+  - Sms indication type: Service TYPE Emergency Services

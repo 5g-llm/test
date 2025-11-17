@@ -1,0 +1,19 @@
+Test Case 51
+============
+
+Summary:
+  UE sends: Service Request
+  Network mode: Send
+  Network requeste/reply: Deregistration Request
+
+Procedure:
+  1) UL → Network: Service Request
+  2) Network action: Send
+  3) DL ← Network: Deregistration Request
+
+Downlink Parameters:
+  - Gmm cause: Cause Message TYPE NOT Compatible with the Protocol State
+  - Security header type: Integrity protected with new security context
+  - De registration type – Switch off: 0
+  - De registration type – Tsc: 1
+  - De registration type – Ksi: 3

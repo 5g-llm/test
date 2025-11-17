@@ -1,0 +1,16 @@
+Test Case 152
+=============
+
+Summary:
+  UE sends: Registration Request
+  Network mode: Send
+  Network requeste/reply: Configuration Update Command
+
+Procedure:
+  1) UL → Network: Registration Request
+  2) Network action: Send
+  3) DL ← Network: Configuration Update Command
+
+Downlink Parameters:
+  - Sms indication type: Service TYPE Emergency Services
+  - Security header type: Security Header FOR Service Request Message

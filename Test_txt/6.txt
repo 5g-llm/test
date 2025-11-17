@@ -1,0 +1,18 @@
+Test Case 6
+===========
+
+Summary:
+  UE sends: Registration Request
+  Network mode: Send
+  Network requeste/reply: Registration Reject
+
+Procedure:
+  1) UL → Network: Registration Request
+  2) Network action: Send
+  3) DL ← Network: Registration Reject
+
+Downlink Parameters:
+  - Security header type: Security Header Integrity Protected and new Security Context
+  - Gmm cause: Cause Congestion
+  - T3346 value: 10000
+  - T3502 value: 100

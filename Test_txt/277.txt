@@ -1,0 +1,17 @@
+Test Case 277
+=============
+
+Summary:
+  UE sends: Identity Response
+  Network mode: Send
+  Network requeste/reply: Configuration Update Command
+
+Procedure:
+  1) UL → Network: Identity Response
+  2) Network action: Send
+  3) DL ← Network: Configuration Update Command
+
+Downlink Parameters:
+  - Security header type: Integrity protected
+  - Network daylight saving time: PLUS 1 HOUR Adjustment FOR Daylight Saving TIME
+  - Sms indication type: Service TYPE Emergency Services

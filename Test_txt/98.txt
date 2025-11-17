@@ -1,0 +1,17 @@
+Test Case 98
+============
+
+Summary:
+  UE sends: Service Request
+  Network mode: Send
+  Network requeste/reply: Configuration Update Command
+
+Procedure:
+  1) UL → Network: Service Request
+  2) Network action: Send
+  3) DL ← Network: Configuration Update Command
+
+Downlink Parameters:
+  - Network daylight saving time: NO Adjustment FOR Daylight Saving TIME
+  - Sms indication type: Service TYPE Elevated Signalling
+  - Security header type: Security Header Integrity Protected and new Security Context

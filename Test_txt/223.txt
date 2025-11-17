@@ -1,0 +1,17 @@
+Test Case 223
+=============
+
+Summary:
+  UE sends: Service Request
+  Network mode: Send
+  Network requeste/reply: Service Reject
+
+Procedure:
+  1) UL → Network: Service Request
+  2) Network action: Send
+  3) DL ← Network: Service Reject
+
+Downlink Parameters:
+  - T3448 value: 100
+  - Eap message: 100
+  - Pdu session status: 100

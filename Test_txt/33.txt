@@ -1,0 +1,16 @@
+Test Case 33
+============
+
+Summary:
+  UE sends: Security Mode Complete
+  Network mode: Send
+  Network requeste/reply: Gmm Status
+
+Procedure:
+  1) UL → Network: Security Mode Complete
+  2) Network action: Send
+  3) DL ← Network: Gmm Status
+
+Downlink Parameters:
+  - Security header type: Security Header Integrity Protected and new Security Context
+  - Gmm cause: Cause Illegal ME

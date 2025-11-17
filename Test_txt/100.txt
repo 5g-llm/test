@@ -1,0 +1,16 @@
+Test Case 100
+=============
+
+Summary:
+  UE sends: Registration Complete
+  Network mode: Send
+  Network requeste/reply: Gmm Status
+
+Procedure:
+  1) UL → Network: Registration Complete
+  2) Network action: Send
+  3) DL ← Network: Gmm Status
+
+Downlink Parameters:
+  - Gmm cause: Cause Insufficient USER Plane Resources FOR THE PDU Session
+  - Security header type: Integrity protected

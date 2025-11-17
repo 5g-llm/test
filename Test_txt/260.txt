@@ -1,0 +1,17 @@
+Test Case 260
+=============
+
+Summary:
+  UE sends: Registration Complete
+  Network mode: Send
+  Network requeste/reply: Gmm Status
+
+Procedure:
+  1) UL → Network: Registration Complete
+  2) Network action: Send
+  3) DL ← Network: Gmm Status
+
+Downlink Parameters:
+  - Gmm cause: Cause Message NOT Compatible with the Protocol State
+  - Security header type: Plain NAS message (no protection)
+  - Gmm status security: Disabled

@@ -1,0 +1,17 @@
+Test Case 134
+=============
+
+Summary:
+  UE sends: Identity Response
+  Network mode: Send
+  Network requeste/reply: Service Reject
+
+Procedure:
+  1) UL → Network: Identity Response
+  2) Network action: Send
+  3) DL ← Network: Service Reject
+
+Downlink Parameters:
+  - Gmm cause: Cause Illegal UE
+  - T3346 value: 100
+  - T3448 value: 100

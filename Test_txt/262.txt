@@ -1,0 +1,19 @@
+Test Case 262
+=============
+
+Summary:
+  UE sends: Service Request
+  Network mode: Send
+  Network requeste/reply: Security Mode Command
+
+Procedure:
+  1) UL → Network: Service Request
+  2) Network action: Send
+  3) DL ← Network: Security Mode Command
+
+Downlink Parameters:
+  - Ngksi tsc: 3
+  - Ngksi ksi: 1
+  - Abba: 0000
+  - Security header type: Plain NAS message (no protection)
+  - Security mode command security: Disabled

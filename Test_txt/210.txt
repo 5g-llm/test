@@ -1,0 +1,15 @@
+Test Case 210
+=============
+
+Summary:
+  UE sends: Registration Complete
+  Network mode: Send
+  Network requeste/reply: Identity Request
+
+Procedure:
+  1) UL → Network: Registration Complete
+  2) Network action: Send
+  3) DL ← Network: Identity Request
+
+Downlink Parameters:
+  - None

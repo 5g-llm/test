@@ -1,0 +1,17 @@
+Test Case 169
+=============
+
+Summary:
+  UE sends: Authentication Response
+  Network mode: Send
+  Network requeste/reply: Gmm Status
+
+Procedure:
+  1) UL → Network: Authentication Response
+  2) Network action: Send
+  3) DL ← Network: Gmm Status
+
+Downlink Parameters:
+  - Gmm cause: Cause NON 5g Authentication Unacceptable
+  - Security header type: Plain NAS message (no protection)
+  - Gmm status security: Disabled

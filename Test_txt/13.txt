@@ -1,0 +1,15 @@
+Test Case 13
+============
+
+Summary:
+  UE sends: Identity Response
+  Network mode: Send
+  Network requeste/reply: Authentication Reject
+
+Procedure:
+  1) UL → Network: Identity Response
+  2) Network action: Send
+  3) DL ← Network: Authentication Reject
+
+Downlink Parameters:
+  - Security header type: Plain NAS message (no protection)
